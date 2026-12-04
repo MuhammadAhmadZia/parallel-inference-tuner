@@ -1,0 +1,20 @@
+# Attaches a ZIP of the agent skill to a GitHub release, for the Claude and ChatGPT apps.
+name: Release skill
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd skills && zip -qr ../parallel-inference-tuner.zip parallel-inference-tuner
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.release.tag_name }}"
+          if [ -z "$TAG" ]; then TAG=skill-latest; gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Agent skill: parallel-inference-tuner" --notes "Upload parallel-inference-tuner.zip in the Claude or ChatGPT app under Skills, or install with: npx skills add MuhammadAhmadZia/parallel-inference-tuner"; fi
+          gh release upload "$TAG" parallel-inference-tuner.zip --clobber

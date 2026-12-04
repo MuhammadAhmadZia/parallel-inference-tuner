@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "parallel-inference-tuner"
+version = "0.1.0"
+description = "Find the fastest and most energy-efficient threads, processes and micro-batching for model inference on your machine: measures XGBoost, LightGBM, CatBoost, scikit-learn, ONNX Runtime or PyTorch models, detects container CPU limits and oversubscription, and simulates online serving against a latency target."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Muhammad Ahmad Zia", email = "muhammad.zia@cs.uol.edu.pk" }]
+keywords = ["inference", "parallel-computing", "multithreading", "multiprocessing", "batching", "micro-batching", "latency", "throughput", "energy", "green-ai", "xgboost", "lightgbm", "onnxruntime", "openmp", "oversubscription"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: System :: Benchmark",
+]
+dependencies = ["numpy>=1.21", "greeninfer>=0.1.0"]
+
+[project.optional-dependencies]
+threadpoolctl = ["threadpoolctl>=3.1"]
+pandas = ["pandas>=1.3"]
+onnx = ["onnxruntime>=1.16"]
+all = ["threadpoolctl>=3.1", "pandas>=1.3", "xgboost>=1.7", "lightgbm>=3.3", "scikit-learn>=1.0", "joblib>=1.1", "onnxruntime>=1.16"]
+test = ["pytest>=7", "scikit-learn>=1.0", "threadpoolctl>=3.1"]
+
+[project.scripts]
+parallel-inference-tuner = "parallel_inference_tuner.cli:main"
+
+[project.urls]
+Homepage = "https://www.ahmadzia.com/tools/parallel-inference-tuner"
+Source = "https://github.com/MuhammadAhmadZia/parallel-inference-tuner"
+Issues = "https://github.com/MuhammadAhmadZia/parallel-inference-tuner/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/parallel_inference_tuner"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
