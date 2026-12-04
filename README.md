@@ -111,6 +111,17 @@ This tool supports **SDG target 7.3** (double the global rate of improvement in 
 
 Built by [Ahmad Zia](https://www.ahmadzia.com), who researches energy-efficient inference for gradient-boosted tree models and teaches parallel and distributed computing. MIT licensed.
 
+<!-- ahmadzia-links -->
+## Guide, help and author
+
+- **Full guide with examples and FAQs:** [www.ahmadzia.com/tools/parallel-inference-tuner](https://www.ahmadzia.com/tools/parallel-inference-tuner)
+- **Background reading:** [How much energy does an AI query use?](https://www.ahmadzia.com/blog/ai-energy-consumption-per-query)
+- **All 30 free tools and agent skills:** [ahmadzia.com/tools](https://www.ahmadzia.com/tools) · [ahmadzia.com/skills](https://www.ahmadzia.com/skills)
+- **Want it set up, fixed or tuned for your store?** [Book a free call](https://www.ahmadzia.com/contact)
+
+Built by **[Ahmad Zia](https://www.ahmadzia.com)** (Muhammad Ahmad Zia), an AI consultant for ecommerce since 2020 and green AI researcher at the University of Lahore. [Research](https://www.ahmadzia.com/research) · [Google Scholar](https://scholar.google.com/citations?user=sqjdX2EAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-3208-6246) · [LinkedIn](https://www.linkedin.com/in/muhammad-ahmadzia/) · [GitHub](https://github.com/MuhammadAhmadZia)
+<!-- /ahmadzia-links -->
+
 ## More AI cost control tools
 
 - [llm-cost-shield](https://github.com/MuhammadAhmadZia/llm-cost-shield): Stop surprise LLM bills with per-user budgets, caching and cheap-model routing

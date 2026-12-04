@@ -34,8 +34,13 @@ parallel-inference-tuner = "parallel_inference_tuner.cli:main"
 
 [project.urls]
 Homepage = "https://www.ahmadzia.com/tools/parallel-inference-tuner"
+Documentation = "https://www.ahmadzia.com/tools/parallel-inference-tuner"
 Source = "https://github.com/MuhammadAhmadZia/parallel-inference-tuner"
 Issues = "https://github.com/MuhammadAhmadZia/parallel-inference-tuner/issues"
+Changelog = "https://github.com/MuhammadAhmadZia/parallel-inference-tuner/blob/main/CHANGELOG.md"
+Author = "https://www.ahmadzia.com"
+Research = "https://www.ahmadzia.com/research"
+
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/parallel_inference_tuner"]
